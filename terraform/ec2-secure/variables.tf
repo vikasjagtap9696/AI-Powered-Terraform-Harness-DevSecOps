@@ -13,5 +13,5 @@ variable "project_name" {
 variable "ssh_cidr" {
   description = "CIDR allowed for SSH"
   type        = string
-  default     = "13.233.3.4/32"
+  default     = "13.206.68.90/32"
 }
