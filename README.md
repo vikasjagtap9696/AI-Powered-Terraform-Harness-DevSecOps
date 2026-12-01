@@ -1,14 +1,7 @@
-# 🚀 Terraform with Harness AI
+# 🚀 AI-Powered Terraform Harness DevSecOps
 
-### AI-Assisted Infrastructure Automation & DevSecOps Pipeline
+### AI-Assisted Infrastructure Automation & DevSecOps Pipeline on AWS
 
-![Terraform](https://img.shields.io/badge/Terraform-IaC-844FBA?logo=terraform&logoColor=white)
-![Harness](https://img.shields.io/badge/Harness-CI%2FCD-00ADE4)
-![AWS](https://img.shields.io/badge/AWS-Cloud-FF9900?logo=amazonwebservices&logoColor=white)
-![Checkov](https://img.shields.io/badge/Checkov-Security-green)
-![Ollama](https://img.shields.io/badge/Ollama-Local%20AI-black)
-![Python](https://img.shields.io/badge/Python-Automation-3776AB?logo=python&logoColor=white)
-![Slack](https://img.shields.io/badge/Slack-Notifications-4A154B?logo=slack&logoColor=white)
 
 ## 📌 Project Overview
 
@@ -18,11 +11,7 @@ The pipeline uses an AWS EC2-hosted Harness Linux Delegate and EC2 IAM role auth
 
 ## 🏗️ Architecture Diagram
 
-![Terraform with Harness AI Architecture](Architucture/architecture.png.png)
-
-## 📸 Pipeline Execution
-
-![Harness Pipeline Execution](Architucture/Screenshot%202026-11-28%20174002.png)
+![AI-Powered Terraform Harness DevSecOps Architecture](Architucture/architecture.png)
 
 ## ✨ Key Features
 
@@ -88,9 +77,9 @@ flowchart TD
 ## 📂 Repository Structure
 
 ```text
-Terraform-with-Harness-AI/
+AI-Powered-Terraform-Harness-DevSecOps/
 ├── Architucture/
-│   ├── architecture.png
+│   ├── architecture.png.png
 │   └── Screenshot 2026-11-28 174002.png
 ├── scripts/
 │   └── ai_terraform_review_ollama.py
@@ -106,13 +95,13 @@ Terraform-with-Harness-AI/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/abhisheksaste31-source/Terraform-with-Harness-AI.git
-cd Terraform-with-Harness-AI
+git clone https://github.com/vikasjagtap9696/AI-Powered-Terraform-Harness-DevSecOps.git
+cd AI-Powered-Terraform-Harness-DevSecOps
 ```
 
 ### 2. Prepare the execution environment
 
-Install Terraform, Python 3, Checkov, Git, jq, curl and Ollama in the appropriate execution environment. Configure an EC2 IAM role with the required infrastructure and S3 backend permissions.
+Install Terraform, Python 3, Checkov, Git, jq, curl, AWS CLI and Ollama in the appropriate execution environment. Configure an EC2 IAM role with the required infrastructure and S3 backend permissions.
 
 ```bash
 terraform version
@@ -169,12 +158,11 @@ This project demonstrates practical integration of Infrastructure as Code, CI/CD
 
 ## 👨‍💻 Author
 
-**Abhishek Saste**  
+**Vikas Jagtap**  
 Cloud & DevOps Enthusiast | AWS | Terraform | AI Automation
 
-- 💼 [LinkedIn](https://www.linkedin.com/in/abhisheksaste/)
-- 🐙 [GitHub](https://github.com/abhisheksaste31-source)
-- 📦 [Project Repository](https://github.com/abhisheksaste31-source/Terraform-with-Harness-AI)
+- 🐙 [GitHub](https://github.com/vikasjagtap9696)
+- 📦 [Project Repository](https://github.com/vikasjagtap9696/AI-Powered-Terraform-Harness-DevSecOps)
 
 ---
 
